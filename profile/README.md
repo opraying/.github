@@ -1,54 +1,21 @@
-<div align="center">
+# OPRAYING
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg">
-  <img alt="OPRAYING. MoonBit libraries for native platforms and JavaScript." src="./banner-light.svg" width="720">
-</picture>
+我们是两个人的小团队，最近在做原生开发。设计和产品的更多介绍在 [opraying.com](https://opraying.com)，标志也在那里。
 
-<br>
+## 最近在做
 
-[opraying.com](https://opraying.com)
+这些是我们正在维护的 MoonBit 模块。同一套界面、布局和响应式可以跑在原生和 JavaScript 上。平台绑定各自独立。
 
-</div>
+**界面与运行时。** [ui](https://github.com/opraying/mbt-ui) 是视图模型，[ui-native](https://github.com/opraying/mbt-ui-native) 把它装到 AppKit、UIKit、GTK、Android、Win32 和网页上。[reactive](https://github.com/opraying/mbt-reactive) 是信号，[reconciler](https://github.com/opraying/mbt-reconciler) 做树的差分，[taffy](https://github.com/opraying/mbt-taffy) 做布局，[tailwind](https://github.com/opraying/mbt-tailwind) 编译样式，[concurrent](https://github.com/opraying/mbt-concurrent) 是不依赖外部函数的并发。
 
-MoonBit libraries for programs that run on a native platform and in JavaScript. The same view, layout, and reactive graph can be used on both. Platform bindings stay in their own modules.
+**平台。** [objc2](https://github.com/opraying/mbt-objc2) 是 Apple，[jni](https://github.com/opraying/mbt-jni) 是 Android，[win32](https://github.com/opraying/mbt-win32) 是 Windows，[linux](https://github.com/opraying/mbt-linux) 是 GTK。[js](https://github.com/opraying/mbt-js) 调用浏览器和 Node 上已有的接口，[hermes](https://github.com/opraying/mbt-hermes) 嵌入 Hermes 虚拟机，[webgpu](https://github.com/opraying/mbt-webgpu) 是原生和浏览器共用的 GPU 接口。
 
-```mermaid
-flowchart TD
-  hosts["Hosts<br/>agent, alchemy, playwright"]
-  effect["Effect<br/>effect, effect-ui"]
-  platform["Platform<br/>objc2, jni, win32, linux, js, hermes, webgpu"]
-  pure["Pure MoonBit<br/>ui, ui-native, reactive, reconciler, taffy, tailwind, concurrent"]
-  hosts --> effect
-  hosts --> platform
-  effect --> pure
-  platform --> pure
-```
+**Effect。** [effect](https://github.com/opraying/mbt-effect) 绑定 TypeScript 的 Effect，[effect-ui](https://github.com/opraying/mbt-effect-ui) 绑定它的界面。[agent](https://github.com/opraying/mbt-agent)、[alchemy](https://github.com/opraying/mbt-alchemy) 和 [playwright](https://github.com/opraying/mbt-playwright) 建在上面。
 
-A module may use one inside it. An inner module does not import an outer one. `effect` and `js` compile to JavaScript only. A native program reaches the operating system through `objc2`, `jni`, `win32`, or `linux`, and reaches JavaScript through `hermes`.
+## 我们在意的
 
-## Pure MoonBit
+人很少，但对新东西很开放。Web、原生，以及刚出现的工具，我们都愿意亲手试一试。细节、界面和完成度，我们要求很高。
 
-No FFI. These compile to `native` and `js`. `concurrent` also compiles to `wasm`.
+## 联系
 
-[reactive](https://github.com/opraying/mbt-reactive) is the signal graph. [reconciler](https://github.com/opraying/mbt-reconciler) diffs a keyed tree. [taffy](https://github.com/opraying/mbt-taffy) computes layout. [tailwind](https://github.com/opraying/mbt-tailwind) compiles utility classes. [ui](https://github.com/opraying/mbt-ui) is the view model. [ui-native](https://github.com/opraying/mbt-ui-native) mounts it on AppKit, UIKit, GTK, Android, Win32, and the DOM. [concurrent](https://github.com/opraying/mbt-concurrent) is structured concurrency.
-
-## Platform
-
-Each binding has a runtime, a generated layer, and a typed overlay.
-
-[objc2](https://github.com/opraying/mbt-objc2) is the Apple SDK. [jni](https://github.com/opraying/mbt-jni) is Android. [win32](https://github.com/opraying/mbt-win32) is Windows. [linux](https://github.com/opraying/mbt-linux) is GTK and GLib. [js](https://github.com/opraying/mbt-js) calls `globalThis`. [hermes](https://github.com/opraying/mbt-hermes) embeds the Hermes virtual machine. [webgpu](https://github.com/opraying/mbt-webgpu) is one GPU API for native and the browser.
-
-## Effect
-
-[effect](https://github.com/opraying/mbt-effect) binds the TypeScript Effect library. [effect-ui](https://github.com/opraying/mbt-effect-ui) binds its UI. [agent](https://github.com/opraying/mbt-agent), [alchemy](https://github.com/opraying/mbt-alchemy), and [playwright](https://github.com/opraying/mbt-playwright) are built on `effect`.
-
-<details>
-<summary>License</summary>
-
-The MoonBit modules are Apache-2.0. Copyright the opraying contributors.
-
-Upstream libraries keep their own licenses. Effect, Hermes, taffy, and Tailwind are MIT. Playwright is Apache-2.0. GTK and GLib are LGPL and are called as shared libraries.
-
-</details>
+欢迎来信 [hi@opraying.com](mailto:hi@opraying.com)。
