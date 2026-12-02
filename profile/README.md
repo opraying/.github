@@ -1,8 +1,8 @@
-> *A tiny studio crafting things we enjoy.*
+> *An independent studio crafting things we genuinely want to use.*
 
-**Opraying** is an independent two-person studio — one designer, one developer — building thoughtful software and tangible goods we genuinely want to use.
+**Opraying** is a design and engineering studio run by a designer and a developer. Most of our software work focuses on **high-quality native applications**, alongside web experiences and open-source tools.
 
-Right now, most of our engineering focus goes into **high-quality native applications**, while keeping one foot in the web. Staying small is intentional: it lets us stay curious about new languages, emerging frameworks, and ideas on the frontier, exploring them firsthand instead of waiting for consensus. Above all, we care deeply about craft — typography, tactile feel, subtle interactions, and finish. We'd rather take the time to get the details right than ship something that feels almost there.
+We stay curious about new languages, emerging frameworks, and ideas on the frontier — preferring to explore and build firsthand rather than wait for consensus. Above all, we care deeply about craft: typography, tactile feel, subtle interactions, and finish. We'd rather take the time to get the details right than ship something that feels almost there.
 
 ## What We Build With
 
