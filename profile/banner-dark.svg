@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="200" viewBox="0 0 960 200" role="img" aria-label="OPRAYING. MoonBit libraries for native platforms and JavaScript.">
+  <title>OPRAYING</title>
+  <g fill="#f5f5f4">
+    <rect x="64" y="58" width="14" height="14"/>
+    <rect x="86" y="58" width="14" height="14" opacity="0.72"/>
+    <rect x="108" y="58" width="14" height="14" opacity="0.44"/>
+    <rect x="130" y="58" width="14" height="14" opacity="0.22"/>
+  </g>
+  <text x="64" y="118" fill="#f5f5f4" font-family="ui-sans-serif, system-ui, sans-serif" font-size="42" font-weight="650" letter-spacing="3">OPRAYING</text>
+  <text x="64" y="154" fill="#a8a29e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="18">MoonBit libraries for native platforms and JavaScript</text>
+</svg>
