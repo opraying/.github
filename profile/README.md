@@ -1,70 +1,58 @@
-<div align="center">
+> *A tiny studio crafting things we enjoy.*
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./banner-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./banner-light.svg">
-  <img alt="OPRAYING" src="./banner-light.svg" width="640">
-</picture>
+**Opraying** is an independent two-person studio — one designer, one developer — building thoughtful software and tangible goods we genuinely want to use.
 
-<br>
+Right now, most of our engineering focus goes into **high-quality native applications**, while keeping one foot in the web. Staying small is intentional: it lets us stay curious about new languages, emerging frameworks, and ideas on the frontier, exploring them firsthand instead of waiting for consensus. Above all, we care deeply about craft — typography, tactile feel, subtle interactions, and finish. We'd rather take the time to get the details right than ship something that feels almost there.
 
-[opraying.com](https://opraying.com)
+## What We Build With
 
-</div>
+- **Native Apps & Tooling** — Native software built on our own MoonBit and Hermes stack, alongside deep experience with React Native.
+- **Frontend & Web** — Responsive web interfaces crafted with TypeScript, React, Vue, Vite, and Rust.
+- **Full-Stack & APIs** — End-to-end web apps and backend services built with [Effect](https://effect.website), often running at the edge on Cloudflare Workers.
 
-我们是两个人。一个做设计，一个写代码，一起做想做的小东西。眼下主要在写原生应用，Web 也还在做。官网有标志，也有我们各自在忙什么。
+## What We're Maintaining
 
-## 我们在意的
+Alongside our own apps, we actively maintain an open-source collection of [MoonBit](https://www.moonbitlang.com) modules spanning UI, native platform bindings, and the Effect ecosystem.
 
-人很少，所以新东西会自己上手，而不是先看别人怎么评价。Web、原生，以及刚出现的工具，都愿意试。界面、细节和完成度，不打算将就。
+### UI & Runtime
 
-## 最近在做
+| Module | Description |
+| :--- | :--- |
+| [`ui`](https://github.com/opraying/mbt-ui) | Core UI framework, view models, and headless components for native and web. |
+| [`ui-native`](https://github.com/opraying/mbt-ui-native) | Native UI hosts for AppKit, UIKit, GTK, Android, Win32, and the DOM. |
+| [`reactive`](https://github.com/opraying/mbt-reactive) | Fine-grained signals, memos, and incremental computation. |
+| [`reconciler`](https://github.com/opraying/mbt-reconciler) | Host-agnostic retained-tree reconciler. |
+| [`taffy`](https://github.com/opraying/mbt-taffy) | CSS flexbox, grid, and block layout engine. |
+| [`tailwind`](https://github.com/opraying/mbt-tailwind) | Tailwind utility compiler, class merging, and stylesheet generation. |
+| [`concurrent`](https://github.com/opraying/mbt-concurrent) | Structured concurrency across native, JS, and WebAssembly. |
 
-这些是正在维护的 MoonBit 模块。外层可以使用内层，内层不反过来依赖外层。`effect` 和 `js` 只编译到 JavaScript。原生程序通过平台绑定接触系统，通过 `hermes` 接触 JavaScript。
+### Platform Bindings
 
-### 界面与运行时
+| Module | Description |
+| :--- | :--- |
+| [`objc2`](https://github.com/opraying/mbt-objc2) | Apple SDK bindings for macOS and iOS. |
+| [`jni`](https://github.com/opraying/mbt-jni) | Android SDK and JNI bindings. |
+| [`win32`](https://github.com/opraying/mbt-win32) | Win32 and WinRT bindings for Windows. |
+| [`linux`](https://github.com/opraying/mbt-linux) | GTK, GLib, and XDG portal bindings for Linux. |
+| [`js`](https://github.com/opraying/mbt-js) | JavaScript host bindings for the DOM, Web APIs, Node, and Bun. |
+| [`hermes`](https://github.com/opraying/mbt-hermes) | Embedded Hermes JavaScript engine for native MoonBit apps. |
+| [`webgpu`](https://github.com/opraying/mbt-webgpu) | Unified WebGPU bindings for both native backends and the browser. |
 
-没有外部函数。除特别注明的以外，都同时编译到 `native` 和 `js`。
+### Effect Ecosystem
 
-- [ui](https://github.com/opraying/mbt-ui)：视图模型和无头组件。浏览器宿主单独放在只面向 `js` 的包里。
-- [ui-native](https://github.com/opraying/mbt-ui-native)：把同一棵视图装到 AppKit、UIKit、GTK、Android、Win32 和网页上。
-- [reactive](https://github.com/opraying/mbt-reactive)：信号、记忆和增量计算。
-- [reconciler](https://github.com/opraying/mbt-reconciler)：按 key 差分一棵保留树，由宿主去改节点。
-- [taffy](https://github.com/opraying/mbt-taffy)：计算 flex、grid 和 block 的几何，不负责绘制。
-- [tailwind](https://github.com/opraying/mbt-tailwind)：把工具类编译成样式表，并合并冲突的类名。
-- [concurrent](https://github.com/opraying/mbt-concurrent)：结构化并发，另有 `wasm` 目标。
+| Module | Description |
+| :--- | :--- |
+| [`effect`](https://github.com/opraying/mbt-effect) | MoonBit bindings for TypeScript's Effect. |
+| [`effect-ui`](https://github.com/opraying/mbt-effect-ui) | Components, views, and hosts built on `effect`. |
+| [`agent`](https://github.com/opraying/mbt-agent) | Effect-typed agent framework with storage, platform hosts, and testing tools. |
+| [`alchemy`](https://github.com/opraying/mbt-alchemy) | Infrastructure described as Effects. |
+| [`playwright`](https://github.com/opraying/mbt-playwright) | Effect-powered browser automation with Playwright. |
 
-### 平台
+## About Us & Contact
 
-每个绑定都有运行时、生成层和手写的类型层。
+We're **Qiu** and **Ray**:
 
-- [objc2](https://github.com/opraying/mbt-objc2)：Apple SDK。
-- [jni](https://github.com/opraying/mbt-jni)：Android SDK。
-- [win32](https://github.com/opraying/mbt-win32)：Win32 和 WinRT。
-- [linux](https://github.com/opraying/mbt-linux)：GTK 和 GLib。
-- [js](https://github.com/opraying/mbt-js)：浏览器、Node 和 Bun 上已经存在的接口。
-- [hermes](https://github.com/opraying/mbt-hermes)：嵌入 Hermes 虚拟机，链接预编译的 kit。
-- [webgpu](https://github.com/opraying/mbt-webgpu)：原生和浏览器共用的一套 GPU 接口。
+- **Qiu** — Designs merchandise and cultural goods, currently crafting physical pieces for coffee shops. Drawn to objects you can hold in your hand that carry real warmth.
+- **Ray** — Builds web and native software, drawn to MoonBit, TypeScript, Effect, and quiet attention to detail. Currently working on a native macOS app.
 
-### Effect
-
-编译到 JavaScript，不另做一套运行时。
-
-- [effect](https://github.com/opraying/mbt-effect)：绑定 TypeScript 的 Effect。数据、模式、服务和层都由 MoonBit 描述。
-- [effect-ui](https://github.com/opraying/mbt-effect-ui)：绑定 Effect 的界面。纯 MoonBit 的界面在 `ui`。
-- [agent](https://github.com/opraying/mbt-agent)：Yielded Agent，包括存储、平台宿主和测试。
-- [alchemy](https://github.com/opraying/mbt-alchemy)：用 Effect 描述基础设施。
-- [playwright](https://github.com/opraying/mbt-playwright)：浏览器自动化。`Browser` 是服务，`Page` 和 `Locator` 是值。
-
-## 联系
-
-欢迎来信 [hi@opraying.com](mailto:hi@opraying.com)。
-
-<details>
-<summary>许可</summary>
-
-这些 MoonBit 模块是 Apache-2.0，版权归 opraying 贡献者。
-
-上游库保留各自的许可。Effect、Hermes、taffy 和 Tailwind 是 MIT。Playwright 是 Apache-2.0。GTK 和 GLib 是 LGPL，这里以共享库的方式调用。
-
-</details>
+Have an idea, a question, or just want to say hello? Reach us at [hi@opraying.com](mailto:hi@opraying.com), visit [opraying.com](https://opraying.com), or find Ray on X at [@xesrevinu](https://x.com/xesrevinu).
